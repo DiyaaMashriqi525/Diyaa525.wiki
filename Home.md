@@ -1,3 +1,7 @@
+# Table of content
+1. [Paragragh1](#Heading-1)
+2. [Paragragh2](##Heading-2)
+
 # Heading 1
 Test inserted here
 1. option 1
@@ -14,5 +18,5 @@ Test inserted here
 #### Heading 4
 ![](https://github.com/DiyaaMashriqi525/Diyaa525/blob/main/Bird.jfif)
 ###### Heading 5
-
+[202120264@students.asu.edu.jo](mailto:202120264@students.asu.edu.jo)
 Welcome to the Diyaa525 wiki!
