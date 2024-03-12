@@ -12,6 +12,7 @@ Test inserted here
 ---|---|---
 |text1|text2|text3|
 #### Heading 4
+![](https://github.com/DiyaaMashriqi525/Diyaa525/blob/main/Bird.jfif)
 ###### Heading 5
 
 Welcome to the Diyaa525 wiki!
