@@ -1,7 +1,11 @@
+# Table of content
+ 1. [What is ASU edugate?](#What-is-ASU-edugate?)
+ 2. [How to login to the edugate](##How-to-login-to-the-edugate)
+ 3. [how to submit  homework](##how-to-submit-homework)
 # What is ASU edugate?
  The ASU edugate is a system made for the one of the best private universities which is applied private science university. It has multiple tasks in the websites which are submitting homework, uploading the slides, and many more. You can also have your exams in the edugate. There will be a video to explain even more. 
 ![image](https://github.com/DiyaaMashriqi525/Diyaa525/assets/163130753/6b07d374-eb9b-4547-a184-55505d5b3447)
-# How to login to the edugate  
+## How to login to the edugate  
 1. press here to start your login
 
 ![image](https://github.com/DiyaaMashriqi525/Diyaa525/assets/163130753/76af40d2-4499-4aa4-9ee9-81cea7b47abe)
